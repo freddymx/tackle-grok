@@ -1,9 +1,9 @@
 # Tackle Grok
 
-**A Grok (xAI) provider for [Laravel Tackle](https://github.com/JordanDalton/laravel-tackle)
+**A Grok (xAI) provider for [Laravel Tackle](https://github.com/freddymx/laravel-tackle)
 — run your in-app AI coding agent on Grok models.**
 
-> 📚 **Full documentation: [tackle.jordandalton.com](https://tackle.jordandalton.com)**
+> 📚 **Full documentation: [the harness documentation](https://github.com/freddymx/laravel-tackle)**
 
 ```env
 AI_CODE_PROVIDER=grok
@@ -37,7 +37,7 @@ php artisan tackle:install grok
 Or via Composer directly:
 
 ```bash
-composer require jordandalton/tackle-grok
+composer require freddymx/tackle-grok
 php artisan vendor:publish --tag=tackle-grok-config   # optional
 ```
 
@@ -143,6 +143,14 @@ composer install
 ./vendor/bin/pest
 ./vendor/bin/pint
 ```
+
+## Attribution
+
+This package is a fork of
+[jordandalton/tackle-grok](https://github.com/JordanDalton/tackle-grok),
+by Jordan Dalton, under the same MIT licence. It targets the
+[freddymx/laravel-tackle](https://github.com/freddymx/laravel-tackle) fork of
+the harness it extends.
 
 ## License
 
